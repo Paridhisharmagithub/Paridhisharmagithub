@@ -131,7 +131,6 @@ I like exploring how LLMs can go beyond generating responses to reasoning, using
 I'm always interested in collaborating on projects involving **AI Engineering, Agentic AI, Generative AI, and Full-Stack Development**.
 
 
-\
 
 
 **Building, learning, and experimenting with AI — one project at a time.**
