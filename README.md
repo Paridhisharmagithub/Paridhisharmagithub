@@ -112,11 +112,17 @@ I like exploring how LLMs can go beyond generating responses to reasoning, using
 
 ---
 
+
 ## 📊 GitHub Statistics
 
-\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Paridhisharmagithub&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Paridhisharmagithub\&show_icons=true\&theme=radical\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhisharmagithub&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhisharmagithub\&layout=compact\&theme=radical\&hide_border=true)" height="165" /> \</p>
+<p align="center">
+  <img height="180" src="https://github-readme-stats.vercel.app/api?username=Paridhisharmagithub&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" />
+  <img height="180" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhisharmagithub&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
-\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Paridhisharmagithub&theme=radical&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Paridhisharmagithub\&theme=radical\&hide_border=true)" /> \</p>
+<p align="center">
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Paridhisharmagithub&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
