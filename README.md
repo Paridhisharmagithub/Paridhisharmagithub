@@ -1,65 +1,142 @@
-# **Paridhi Sharma**   
-**Software Engineer | Full-Stack Web Developer** 
+# Hi, I'm Paridhi Sharma 👋
 
-🏆 IEEE ICDSINC 2025 Best Paper Award Recipient
+### AI Engineer | Full-Stack Developer | Agentic AI & LLM Applications
 
-💼 Software Engineering Intern @ Samsung R&D Institute India
+🏆 **IEEE ICDSINC 2025 – Best Paper Award**
+🔬 **Research Intern – Samsung R&D Institute India (PRISM Program)**
+🎓 **B.Tech Computer Science & Engineering | IIIT Naya Raipur | 2027**
 
-📚 Interested in Generative AI, Retrieval-Augmented Generation (RAG), Scalable Web Systems, and Real-World Product Development
+I enjoy building AI-powered applications and full-stack systems that solve practical problems. My interests lie in **Generative AI, Agentic Systems, Retrieval-Augmented Generation (RAG), and scalable software development**.
+
+I like exploring how LLMs can go beyond generating responses to reasoning, using tools, retrieving information, and executing multi-step workflows.
+
+---
+
+## 🚀 Featured Projects
+
+### 1. CareerPilot – Agentic AI Career Assistant
+
+**LangGraph · LangChain · FastAPI · PostgreSQL · FAISS · Neo4j · MCP**
+
+- Worked on an agentic AI career assistant designed to help users with resume analysis, job discovery, and personalized career guidance.
+- Developed structured agent workflows using LangGraph and LangChain to coordinate multi-step tasks.
+- Integrated LLMs with retrieval systems, databases, and external tools to provide context-aware assistance.
+- Explored state management, tool integration, and workflow orchestration for agent-based applications.
+
+### 2. Personal Study Guide & JEE Test Generator
+
+**Python · Flask · PostgreSQL · FAISS · Sentence Transformers · RAG · LLMs**
+
+🏆 **Best Paper Award – IEEE ICDSINC 2025 | IEEE Publication – March 2026**
+
+- Built an AI-powered platform that generates personalized JEE practice questions from uploaded educational materials.
+- Developed a RAG pipeline involving document processing, embeddings, semantic retrieval, and LLM-based question generation.
+- Indexed 1,200+ question chunks using FAISS and Sentence Transformers for efficient semantic retrieval.
+- Implemented semantic caching to reduce repeated processing and achieve sub-second response latency in testing.
+
+### 3. Healthcare Connect – Full-Stack Healthcare Platform
+
+**React.js · Flask · MongoDB · Firebase · Google Gemini API**
+
+- Developed a healthcare platform integrating an AI health assistant, medical report uploads, OCR-based data extraction, and hospital discovery.
+- Integrated Google Gemini API to support conversational healthcare assistance.
+- Optimized medicine-search queries across 2.79M+ records, achieving search latency below 200 ms.
+- Used Firebase for real-time data synchronization and application workflows.
+
+### 4. Chhattisgarhi–Hindi Speech-to-Speech Translation
+
+**Python · Whisper · IndicTrans2 · MMS-TTS · ONNX · TensorFlow Lite**
+
+- Worked on an offline Android speech-to-speech translation pipeline for Chhattisgarhi and Hindi.
+- Integrated pretrained ASR, translation, and text-to-speech models into a unified workflow.
+- Explored model optimization and lightweight inference using ONNX and TensorFlow Lite.
+
+---
+
+## 💼 Experience
+
+### Research Intern – PRISM Program
+
+**Samsung R&D Institute India | September 2025 – August 2026**
+
+- Explored research areas in Agentic AI and Context Engineering, focusing on how LLM-based agents manage context, memory, and information retrieval.
+- Studied different agent architectures and frameworks, comparing their approaches to tool reliability and multi-turn context retention.
+- Reviewed research literature and documented findings to support technical understanding and evaluation of agent-based systems.
+
+### Full-Stack Developer Intern
+
+**Intugratic Solutions Pvt. Ltd. | July 2025 – September 2025**
+
+- Worked on a chatbot platform using React, Node.js, Express.js, and PostgreSQL.
+- Developed frontend workflows for authentication, chatbot configuration, and conversation management.
+- Built backend REST APIs, worked on database schemas, and integrated LLM APIs and document-upload functionality.
+- Contributed to improving application responsiveness, API handling, and overall user experience.
+
+---
+
+## 🛠️ Tech Stack
+
+**Languages**
+
+
+
+\
+
+
+**AI / ML & Agentic Systems**
+
+
+
+
+
+\
+
+
+**Frontend & Backend**
+
+
+
+
+
+
+\
+
+
+**Databases & Tools**
+
+
+
+
+
+\
 
 
 ---
 
-##  About Me  
-I’m currently studying B.Tech in Computer Science & Engineering at IIIT Naya Raipur and deeply passionate about creating web & AI systems that solve **real-world problems**.  
--  Focused on: Full-Stack Development (React, Flask, MongoDB) & AI/ML integrations  
--  Interests: EdTech platforms, Healthcare digital solutions, Real-time applications  
--  Ask me about: React.js, Python, REST APIs, RAG/LLM architectures, Tailwind CSS  
--  Fun fact: I love bridging design, code, and meaningful user impact  
+## 🏆 Achievements
+
+- 🥇 **Best Paper Award** – IEEE ICDSINC 2025.
+- 🏆 **Winner** – Technovate Ideathon 2025.
+- ⭐ **Top 15 Finalist** – IIT BHU Hackathon 2025.
+- 🏅 **Track Winner** – AmpliCode Hackathon 2025.
+- 💻 **LeetCode:** 1811 Max Rating | 452+ Problems Solved.
 
 ---
 
-##  Featured Projects  
-### **Healthcare Connect** | ReactJS · Flask · Firebase · Google Gemini API  
-- Engineered a full-stack healthcare platform integrating an AI health assistant, OCR-based report uploads & hospital locator — increasing patient accessibility by ~70% and automating appointment bookings by ~65%.  
-- Developed the AI chatbot using Google Gemini API and OCR extraction; digitized over **80%** of uploaded health data.  
-- Devised a scalable medicine search engine handling a dataset of **2.70 Million+** records, optimized API communication with Axios and real-time sync via Firebase Firestore.
+## 📊 GitHub Statistics
 
-### **Personal Study Guide & Test Generator** | ReactJS · Flask · Python · PostgreSQL
-- Built an AI-powered platform to generate JEE mock questions with a cosine similarity average of ~0.61 and a production speed of 10+ questions/minute.  
-- Integrated topic-wise filters, RAG architecture for source-backed generation and personalized learning analytics.  
-- Deployed using ReactJS (frontend), FastAPI (backend) & MongoDB for scalable, low-latency user interaction.
+\<p align="center">   \<img src="[https://github-readme-stats.vercel.app/api?username=Paridhisharmagithub&show_icons=true&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api?username=Paridhisharmagithub\&show_icons=true\&theme=radical\&hide_border=true)" height="165" />   \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhisharmagithub&layout=compact&theme=radical&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhisharmagithub\&layout=compact\&theme=radical\&hide_border=true)" height="165" /> \</p>
 
-### **Web Scraping & Sentiment Analysis Dashboard** | ReactJS · Flask · Selenium · Python  
-- Developed a full-stack application that scrapes YouTube comments, analyses sentiment & engagement metrics, and visualises insights on a custom dashboard — improving data-insight visibility by 40%.  
-- Engineered Flask APIs, Python scripts and asynchronous data pipelines for high-performance analysis workflows.
+\<p align="center">   \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=Paridhisharmagithub&theme=radical&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=Paridhisharmagithub\&theme=radical\&hide_border=true)" /> \</p>
 
 ---
 
-###  GitHub Statistics  
-[![Paridhi’s GitHub Stats](https://github-readme-stats.vercel.app/api?username=Paridhisharmagithub&show_icons=true&theme=radical)](https://github.com/Paridhisharmagithub)  
-[![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Paridhisharmagithub&layout=compact&theme=radical)](https://github.com/Paridhisharmagithub)  
-[![GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=Paridhisharmagithub&theme=radical)](https://github.com/Paridhisharmagithub)  
+## 🤝 Let's Connect
 
----
+I'm always interested in collaborating on projects involving **AI Engineering, Agentic AI, Generative AI, and Full-Stack Development**.
 
-###  Tech Stack  
-| Frontend                                                  | Backend                                     | Databases / Cloud                         | Tools & Others                                |
-|-----------------------------------------------------------|---------------------------------------------|-------------------------------------------|------------------------------------------------|
-| ![React](https://img.shields.io/badge/React-3DAEDA?style=for-the-badge&logo=react&logoColor=white) | ![Flask](https://img.shields.io/badge/Flask-000000?style=for-the-badge&logo=flask&logoColor=white)       | ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)     | ![Git](https://img.shields.io/badge/git-F05033?style=for-the-badge&logo=git&logoColor=white)                |
-| ![Tailwind CSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwindcss&logoColor=white) | ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white) | ![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black)        | ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)              |
-| ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) | ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white)      | ![MySQL](https://img.shields.io/badge/MySQL-00758F?style=for-the-badge&logo=mysql&logoColor=white)          | ![VS Code](https://img.shields.io/badge/VS%20Code-0078D7?style=for-the-badge&logo=visual-studio-code&logoColor=white) |
-| ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)           |                                             |                                           | ![Selenium](https://img.shields.io/badge/Selenium-43B02A?style=for-the-badge&logo=selenium&logoColor=white)        |
-| ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)             |                                             |                                           | ![MATLAB](https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge&logo=matlab&logoColor=white)             |
-| ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)         |                                             |                                           |                                                                                                        |
 
----
+\
 
-###  Connect With Me  
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/paridhisharma36)  
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Paridhisharmagithub)  
-[![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sparidhi161.ps@gmail.com)
 
----
-
-Open to collaborations on **AI**, **Healthcare Tech** & **EdTech** projects — let’s build something meaningful together!
+**Building, learning, and experimenting with AI — one project at a time.**
