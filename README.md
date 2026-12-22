@@ -74,44 +74,33 @@ I like exploring how LLMs can go beyond generating responses to reasoning, using
 
 ---
 
+
 ## 🛠️ Tech Stack
 
-**Languages**
+### 💻 Languages
+<p>
+  <img src="https://skillicons.dev/icons?i=python,cpp,js,ts" />
+</p>
 
+### 🤖 AI / ML & Agentic Systems
+<p>
+  <img src="https://skillicons.dev/icons?i=pytorch,tensorflow" />
+  <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=chainlink&logoColor=white" />
+  <img src="https://img.shields.io/badge/LangGraph-1C3C3C?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/FAISS-0467DF?style=for-the-badge" />
+  <img src="https://img.shields.io/badge/RAG-6A5ACD?style=for-the-badge" />
+</p>
 
+### 🌐 Frontend & Backend
+<p>
+  <img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,nodejs,express,fastapi,flask" />
+</p>
 
-\
+### 🗄️ Databases & Developer Tools
+<p>
+  <img src="https://skillicons.dev/icons?i=postgres,mongodb,mysql,firebase,git,github,vscode" />
+</p>
 
-
-**AI / ML & Agentic Systems**
-
-
-
-
-
-\
-
-
-**Frontend & Backend**
-
-
-
-
-
-
-\
-
-
-**Databases & Tools**
-
-
-
-
-
-\
-
-
----
 
 ## 🏆 Achievements
 
